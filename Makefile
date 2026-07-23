@@ -25,7 +25,7 @@ clean: ## clean
 	sudo rm -rf data logs
 
 up-rustfs: ## Start rustfs.
-	docker run -d --name rustfs -p 9000:9000 -p 9001:9001 \
+	docker run -d --name rustfs -p 19000:9000 -p 19001:9001 \
 		--shm-size=2g \
 		-e RUSTFS_ACCESS_KEY=imo \
 		-e RUSTFS_SECRET_KEY=kuri \
